@@ -48,7 +48,8 @@ npm install
 ```
 
 ### 3. Configuração das Variáveis de Ambiente
-Crie um arquivo `.env` na raiz do projeto com base nas configurações abaixo:
+Crie um arquivo `.env` na raiz do projeto com base no arquivo
+`.env.example`:
 
 ```env
 PORT=7000
@@ -59,6 +60,10 @@ SECRET_TOKEN=seu_token_secreto_aqui
 > ⚠️ **Importante:** Nunca faça commit do arquivo `.env` nem exponha seu cookie `ndus` ou `SECRET_TOKEN` em repositórios públicos.
 
 ### 4. Mapeando o Catálogo (`catalog.json`)
+Copie `catalog.example.json` para `catalog.json` e preencha seus títulos. O
+arquivo `catalog.json` é ignorado pelo Git porque contém links privados do
+TeraBox.
+
 Adicione seus títulos no arquivo `catalog.json` vinculando o ID do IMDb ao link de compartilhamento no TeraBox:
 
 ```json
@@ -92,6 +97,9 @@ http://127.0.0.1:7000/SEU_TOKEN_SECRETO/manifest.json
 ---
 
 ## 🗂️ Padrão Recomendado de Organização no TeraBox
+
+Para um passo a passo de configuração e instalação no Stremio, consulte o
+[guia de uso do addon](docs/como-usar-no-stremio.md).
 
 Para facilitar futuras automações de indexação automática, recomenda-se organizar os arquivos na nuvem seguindo o padrão:
 
